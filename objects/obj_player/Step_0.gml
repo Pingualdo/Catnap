@@ -1,0 +1,102 @@
+#region movimentaçao e gravidade
+
+
+
+if (global.sonho = false)
+{
+move = -keyboard_check(vk_left)+keyboard_check(vk_right)
+hsp = move*spd
+}
+
+
+if (move != 0) 
+{
+	sprite_index = spr_player_move
+    image_xscale = move;
+}
+else
+{
+	sprite_index = spr_player
+}
+
+var move_amount = hsp;
+
+while (move_amount != 0)
+{
+    var step = sign(move_amount);
+
+    if (!place_meeting(x + step, y, obj_solido))
+    {
+        x += step;
+    }
+    else
+    {
+        break;
+    }
+
+    move_amount -= step;
+}
+
+if place_meeting(x, y + vsp, obj_solido)
+{
+	while !place_meeting(x, y + sign(vsp), obj_solido)
+	{
+		y += sign(vsp);
+	}
+	vsp = 0;
+}
+y += vsp;
+y = round(y);
+
+
+if (!global.sonho && place_meeting(x, y + 1, obj_solido))
+   {
+    if (keyboard_check_pressed(vk_space))
+	{
+		audio_play_sound(snd_pulo,1,0,1)
+        vsp = -8;  // Define a força do pulo
+    } else 
+	{
+        vsp = 0;  // Mantém a velocidade em 0 quando no chão e não está pulando
+    }
+} 
+else 
+{
+    vsp += 0.5;  // Gravidade reduzida para queda mais lenta
+}
+
+
+if (!place_meeting(x, y+1, obj_solido)) // está no ar
+{
+    sprite_index = spr_player_pulo;
+    
+    if (vsp < 0) {
+        image_index = 0; // subindo
+    } else {
+        image_index = 1; // caindo
+    }
+}
+
+
+#endregion
+
+// Alterna sonho
+if (keyboard_check_pressed(ord("Z")) && place_meeting(x, y+1, obj_solido))
+{
+	hsp = 0
+    global.sonho = !global.sonho;
+	instance_create_depth(x,y,2,obj_player_sonho)
+}
+
+// Se estiver sonhando
+if (global.sonho)
+{
+    sprite_index = spr_player_sono;
+    image_speed = 1;
+}
+
+if (keyboard_check_pressed(ord("R")))
+{
+	room_restart()
+	global.sonho = false
+}

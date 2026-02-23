@@ -1,0 +1,40 @@
+
+// Gravidade primeiro
+vsp += 0.1;
+
+// Colisão vertical
+if (place_meeting(x, y + vsp, obj_bloco))
+{
+    while (!place_meeting(x, y + sign(vsp), obj_bloco))
+    {
+        y += sign(vsp);
+    }
+    vsp = 0;
+}
+y += vsp;
+
+// --- EMPURRAR CORRETO ---
+
+// Player empurrando da esquerda
+var player = instance_place(x - 1, y, obj_player);
+
+if (player != noone && player.hsp > 0)
+{
+    if (!place_meeting(x + 1, y, obj_bloco) &&
+        !place_meeting(x + 1, y, obj_caixa))
+    {
+        x += 1;
+    }
+}
+
+// Player empurrando da direita
+player = instance_place(x + 1, y, obj_player);
+
+if (player != noone && player.hsp < 0)
+{
+    if (!place_meeting(x - 1, y, obj_bloco) &&
+        !place_meeting(x - 1, y, obj_caixa))
+    {
+        x -= 1;
+    }
+}
