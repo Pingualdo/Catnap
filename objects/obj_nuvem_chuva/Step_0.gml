@@ -1,4 +1,4 @@
-if (global.botao_on == true)
+if (global.chuva == true)
 {
  var xx = x + random_range(-22, 3);
         var yy = y + sprite_height/2;

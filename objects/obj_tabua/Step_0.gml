@@ -38,3 +38,28 @@ if (player != noone && player.hsp < 0)
         x -= 1;
     }
 }
+// Player sonho empurrando da esquerda
+var player = instance_place(x - 1, y, obj_player_sonho);
+
+if (player != noone && player.hsp > 0)
+{
+    if (!place_meeting(x + 1, y, obj_bloco) &&
+        !place_meeting(x + 1, y, obj_caixa))
+    {
+        x += 1;
+    }
+}
+
+// Player sonho empurrando da direita
+player = instance_place(x + 1, y, obj_player_sonho);
+
+if (player != noone && player.hsp < 0)
+{
+    if (!place_meeting(x - 1, y, obj_bloco) &&
+        !place_meeting(x - 1, y, obj_caixa))
+    {
+        x -= 1;
+    }
+}
+
+image_xscale = tamanho

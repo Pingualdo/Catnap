@@ -45,6 +45,8 @@
   "resources":[
     {"id":{"name":"obj_bloco_sn","path":"objects/obj_bloco_sn/obj_bloco_sn.yy",},},
     {"id":{"name":"obj_bloco","path":"objects/obj_bloco/obj_bloco.yy",},},
+    {"id":{"name":"obj_botao_nuvem","path":"objects/obj_botao_nuvem/obj_botao_nuvem.yy",},},
+    {"id":{"name":"obj_botao_sn","path":"objects/obj_botao_sn/obj_botao_sn.yy",},},
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},
     {"id":{"name":"obj_caixa","path":"objects/obj_caixa/obj_caixa.yy",},},
     {"id":{"name":"obj_chegada","path":"objects/obj_chegada/obj_chegada.yy",},},
@@ -65,6 +67,7 @@
     {"id":{"name":"rm_fase2","path":"rooms/rm_fase2/rm_fase2.yy",},},
     {"id":{"name":"rm_fase3","path":"rooms/rm_fase3/rm_fase3.yy",},},
     {"id":{"name":"rm_fase4","path":"rooms/rm_fase4/rm_fase4.yy",},},
+    {"id":{"name":"rm_fase5","path":"rooms/rm_fase5/rm_fase5.yy",},},
     {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},},
     {"id":{"name":"sq_sonho","path":"sequences/sq_sonho/sq_sonho.yy",},},
     {"id":{"name":"sq_trans_1","path":"sequences/sq_trans_1/sq_trans_1.yy",},},
@@ -99,6 +102,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_fase5","path":"rooms/rm_fase5/rm_fase5.yy",},},
     {"roomId":{"name":"rm_fase1","path":"rooms/rm_fase1/rm_fase1.yy",},},
     {"roomId":{"name":"rm_fase2","path":"rooms/rm_fase2/rm_fase2.yy",},},
     {"roomId":{"name":"rm_fase3","path":"rooms/rm_fase3/rm_fase3.yy",},},

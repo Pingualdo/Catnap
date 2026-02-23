@@ -12,9 +12,11 @@ else
 {
     if (y < y_fechado)
     {
-        y += 1;
+        y += 2;
 
         if (y > y_fechado)
             y = y_fechado;
     }
 }
+
+
