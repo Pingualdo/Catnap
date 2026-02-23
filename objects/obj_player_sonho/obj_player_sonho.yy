@@ -39,6 +39,9 @@
     "name":"spr_player_sn",
     "path":"sprites/spr_player_sn/spr_player_sn.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_player_move_sn",
+    "path":"sprites/spr_player_move_sn/spr_player_move_sn.yy",
+  },
   "visible":true,
 }

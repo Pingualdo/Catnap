@@ -40,8 +40,8 @@
     "path":"sprites/spr_player/spr_player.yy",
   },
   "spriteMaskId":{
-    "name":"spr_player_move",
-    "path":"sprites/spr_player_move/spr_player_move.yy",
+    "name":"spr_player_sono",
+    "path":"sprites/spr_player_sono/spr_player_sono.yy",
   },
   "visible":true,
 }
