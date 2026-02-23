@@ -10,8 +10,8 @@
   "name":"obj_tabua",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"blocos",
+    "path":"folders/Objetos/blocos.yy",
   },
   "parentObjectId":{
     "name":"obj_solido",

@@ -10,8 +10,8 @@
   "name":"obj_caixa",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"blocos",
+    "path":"folders/Objetos/blocos.yy",
   },
   "parentObjectId":{
     "name":"obj_solido",
@@ -33,7 +33,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"spr_caixa",
     "path":"sprites/spr_caixa/spr_caixa.yy",

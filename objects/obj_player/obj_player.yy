@@ -15,8 +15,8 @@
     "path":"folders/Objetos/player.yy",
   },
   "parentObjectId":{
-    "name":"obj_solido",
-    "path":"objects/obj_solido/obj_solido.yy",
+    "name":"obj_bloco",
+    "path":"objects/obj_bloco/obj_bloco.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

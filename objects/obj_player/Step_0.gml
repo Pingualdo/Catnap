@@ -85,7 +85,7 @@ if (keyboard_check_pressed(ord("Z")) && place_meeting(x, y+1, obj_solido))
 {
 	hsp = 0
     global.sonho = !global.sonho;
-	instance_create_depth(x,y,2,obj_player_sonho)
+	instance_create_depth(x,y,1.5,obj_player_sonho)
 }
 
 // Se estiver sonhando

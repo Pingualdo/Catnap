@@ -29,7 +29,7 @@
   "origin":7,
   "parent":{
     "name":"Player_sn",
-    "path":"folders/Sprites/Player_sn.yy",
+    "path":"folders/Sprites/Player/Player_sn.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
