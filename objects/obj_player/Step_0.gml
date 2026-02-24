@@ -87,6 +87,8 @@ if (keyboard_check_pressed(ord("Z")) && place_meeting(x, y+1, obj_solido))
     global.sonho = !global.sonho;
 	instance_create_depth(x,y,1.5,obj_player_sonho)
 	if (global.sonho == true)
+	audio_play_sound(snd_purr,1,1,1)
+
 {
 	instance_create_layer(0,0,"player",obj_sonho)
 }
@@ -97,6 +99,11 @@ if (global.sonho)
 {
     sprite_index = spr_player_sono;
     image_speed = 1;
+		
+}
+else
+{
+audio_stop_sound(snd_purr)
 }
 
 if (keyboard_check_pressed(ord("R")))
