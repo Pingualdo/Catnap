@@ -75,8 +75,6 @@
     {"id":{"name":"rm_fase6","path":"rooms/rm_fase6/rm_fase6.yy",},},
     {"id":{"name":"rm_fase7","path":"rooms/rm_fase7/rm_fase7.yy",},},
     {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},},
-    {"id":{"name":"sq_sonho_saindo","path":"sequences/sq_sonho_saindo/sq_sonho_saindo.yy",},},
-    {"id":{"name":"sq_sonho","path":"sequences/sq_sonho/sq_sonho.yy",},},
     {"id":{"name":"sq_trans_1","path":"sequences/sq_trans_1/sq_trans_1.yy",},},
     {"id":{"name":"sq_trans","path":"sequences/sq_trans/sq_trans.yy",},},
     {"id":{"name":"snd_pulo","path":"sounds/snd_pulo/snd_pulo.yy",},},
