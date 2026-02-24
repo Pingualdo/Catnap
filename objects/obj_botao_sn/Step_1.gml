@@ -4,7 +4,7 @@
 
 if (global.sonho)
 {
-    image_alpha = clamp(image_alpha + 0.05, 0, 1);
+    image_alpha = clamp(image_alpha + 0.01, 0, 1);
 }
 else
 {
@@ -28,5 +28,5 @@ if (pressionado)
 {
     image_index = 1;
     global.botao_on = true;
-    global.chuva = true;
+    global.botao_sonho = true;
 }

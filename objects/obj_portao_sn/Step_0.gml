@@ -1,4 +1,4 @@
-if (global.chuva)
+if (global.botao_sonho)
 {
     if (y > y_aberto)
     {
@@ -22,8 +22,4 @@ else
 if (global.sonho == 1)
 {
 	image_index = 1
-}
-else
-{
-	image_index = 0
 }

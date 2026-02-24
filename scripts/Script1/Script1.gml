@@ -9,6 +9,7 @@ global.botao_on = false
 
 
 global.chuva = 0
+global.botao_sonho = 0
 
 
 function sonho_morreu()

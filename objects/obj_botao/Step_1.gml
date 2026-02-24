@@ -1,5 +1,4 @@
 
-
 if (image_index == 0)
 {
 global.botao_on = false

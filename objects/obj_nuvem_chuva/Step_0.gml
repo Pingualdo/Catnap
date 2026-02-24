@@ -3,13 +3,11 @@ var pressionado = place_meeting(x, y, obj_player_sonho)
 if (pressionado)
 {
     image_index = 1;
-    global.botao_on = true;
     global.chuva = true;
 }
 else
 {
     image_index = 0;
-    global.botao_on = false;
     global.chuva = false;
 }
 
