@@ -11,3 +11,7 @@ global.botao_on = false
 global.chuva = 0
 
 
+function sonho_morreu()
+{
+ layer_sequence_create("trans",0,0,sq_sonho_saindo)
+}
