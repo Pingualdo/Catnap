@@ -13,10 +13,7 @@
     "name":"blocos",
     "path":"folders/Objetos/blocos.yy",
   },
-  "parentObjectId":{
-    "name":"obj_nuvem",
-    "path":"objects/obj_nuvem/obj_nuvem.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

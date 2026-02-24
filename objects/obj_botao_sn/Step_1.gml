@@ -30,9 +30,3 @@ if (pressionado)
     global.botao_on = true;
     global.chuva = true;
 }
-else
-{
-    image_index = 0;
-    global.botao_on = false;
-    global.chuva = false;
-}
