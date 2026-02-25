@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_caixa_sn",
   "bboxMode":2,
-  "bbox_bottom":49,
+  "bbox_bottom":50,
   "bbox_left":16,
   "bbox_right":47,
   "bbox_top":25,

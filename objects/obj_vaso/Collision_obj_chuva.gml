@@ -6,3 +6,4 @@ if (cresceu_planta == false)
 	instance_create_depth(49,144,3,obj_plantadura)
 	cresceu_planta = true
 }
+

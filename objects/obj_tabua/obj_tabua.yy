@@ -35,7 +35,7 @@
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"spr_tabua",
     "path":"sprites/spr_tabua/spr_tabua.yy",

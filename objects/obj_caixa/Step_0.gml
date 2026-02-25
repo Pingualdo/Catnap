@@ -3,9 +3,13 @@
 vsp += 0.1;
 
 // Colisão vertical
-if (place_meeting(x, y + vsp, obj_bloco))
+if (place_meeting(x, y + vsp, obj_bloco) 
+||  place_meeting(x, y + vsp, obj_tabua)
+||  place_meeting(x, y + vsp, obj_caixa))
 {
-    while (!place_meeting(x, y + sign(vsp), obj_bloco))
+    while (!place_meeting(x, y + sign(vsp), obj_bloco) 
+    &&     !place_meeting(x, y + sign(vsp), obj_tabua)
+    &&     !place_meeting(x, y + sign(vsp), obj_caixa))
     {
         y += sign(vsp);
     }
