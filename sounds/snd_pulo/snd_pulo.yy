@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":22050,
   "soundFile":"snd_pulo.wav",
-  "volume":0.15,
+  "volume":0.04,
 }
