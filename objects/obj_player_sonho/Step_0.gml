@@ -90,6 +90,7 @@ if (!(place_meeting(x, y+1, obj_solido) ||
 // Se sair do sonho, destrói esse objeto
 if (!global.sonho)
 {
+	   instance_create_depth(x,y-19,1,obj_fumaca)
    instance_destroy();
 }
 
