@@ -12,8 +12,8 @@
   "name":"obj_botao_sn",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"blocos",
+    "path":"folders/Objetos/blocos.yy",
   },
   "parentObjectId":null,
   "persistent":false,

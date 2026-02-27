@@ -13,8 +13,8 @@
   "name":"obj_botao",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"blocos",
+    "path":"folders/Objetos/blocos.yy",
   },
   "parentObjectId":null,
   "persistent":false,
