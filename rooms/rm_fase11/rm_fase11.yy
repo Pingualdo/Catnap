@@ -46,7 +46,7 @@
         {"$GMRInstance":"v4","%Name":"inst_5FA5318D2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5FA5318D2","objectId":{"name":"obj_chegada","path":"objects/obj_chegada/obj_chegada.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":16.0,"y":112.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_1","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":32,"TileCompressedData":[
-          1,84,-4,86,1,29,-26,-2147483648,6,18,19,19,20,19,21,-109,-2147483648,-2,0,-30,-2147483648,-3,0,-25,-2147483648,
+          1,7,-4,86,1,29,-26,-2147483648,-3,19,3,20,19,21,-109,-2147483648,-2,0,-30,-2147483648,-3,0,-25,-2147483648,
           2,0,71,-5,0,-10,-2147483648,6,42,41,42,41,42,43,-3,-2147483648,-3,0,-2,-2147483648,5,80,81,82,91,92,
           -4,0,-9,-2147483648,-5,97,1,32,-3,-2147483648,-5,0,5,80,81,93,91,92,-4,0,-9,-2147483648,6,10,5,9,5,28,
           0,-3,-2147483648,-5,0,3,-2147483648,0,82,-6,0,-5,-2147483648,1,0,-3,-2147483648,6,7,16,9,16,28,0,-3,

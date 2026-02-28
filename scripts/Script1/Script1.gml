@@ -17,4 +17,3 @@ function sonho_morreu()
  layer_sequence_create("trans",0,0,sq_sonho_saindo)
 }
 
-global.potes_derrubados = 0

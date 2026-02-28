@@ -40,7 +40,7 @@ switch (estado)
     m.speed = random_range(0.5,1.5);
 }
 
-global.potes_derrubados += 1
+audio_play_sound(snd_crack,1,0,1)
 instance_destroy();
         
     break;

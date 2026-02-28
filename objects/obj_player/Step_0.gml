@@ -113,3 +113,16 @@ if (keyboard_check_pressed(ord("R")))
 	global.chuva = false
 	global.botao_sonho = 0
 }
+
+// É melhor colocar o 'choose' dentro do IF 
+// Assim o PC só escolhe o som no momento exato do clique.
+if (keyboard_check_pressed(ord("X")) && global.sonho == false)
+{
+    var som = choose(snd_meow1, snd_meow2);
+    audio_play_sound(som, 1, false);
+}
+
+
+
+
+
