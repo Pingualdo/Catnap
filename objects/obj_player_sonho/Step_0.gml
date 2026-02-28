@@ -30,7 +30,8 @@ while (move_amount != 0)
     var step = sign(move_amount);
 
     if (!place_meeting(x + step, y, obj_solido) &&
-        !place_meeting(x + step, y, obj_bloco_sn))
+        !place_meeting(x + step, y, obj_bloco_sn) &&
+        !place_meeting(x + step, y, obj_player))
     {
         x += step;
     }
@@ -44,13 +45,16 @@ while (move_amount != 0)
 
 // ===== COLISÃO VERTICAL =====
 if (place_meeting(x, y + vsp, obj_solido) ||
-    place_meeting(x, y + vsp, obj_bloco_sn))
+    place_meeting(x, y + vsp, obj_bloco_sn) ||
+    place_meeting(x, y + vsp, obj_player))
 {
     while (!place_meeting(x, y + sign(vsp), obj_solido) &&
-           !place_meeting(x, y + sign(vsp), obj_bloco_sn))
+           !place_meeting(x, y + sign(vsp), obj_bloco_sn) &&
+           !place_meeting(x, y + sign(vsp), obj_player))
     {
         y += sign(vsp);
     }
+    
     vsp = 0;
 }
 
@@ -60,7 +64,8 @@ y = round(y);
 // ===== PULO =====
 if (global.sonho &&
    (place_meeting(x, y + 1, obj_solido) ||
-    place_meeting(x, y + 1, obj_bloco_sn)))
+    place_meeting(x, y + 1, obj_bloco_sn) ||
+    place_meeting(x, y + 1, obj_player)))
 {
     if (keyboard_check_pressed(vk_space))
     {
@@ -75,7 +80,8 @@ else
 
 // ===== SPRITE DE PULO =====
 if (!(place_meeting(x, y+1, obj_solido) ||
-      place_meeting(x, y+1, obj_bloco_sn)))
+      place_meeting(x, y+1, obj_bloco_sn) ||
+      place_meeting(x, y+1, obj_player)))
 {
     sprite_index = spr_player_pulo_sn;
 
@@ -90,8 +96,8 @@ if (!(place_meeting(x, y+1, obj_solido) ||
 // Se sair do sonho, destrói esse objeto
 if (!global.sonho)
 {
-	   instance_create_depth(x,y-19,1,obj_fumaca)
-   instance_destroy();
+    instance_create_depth(x, y-19, 1, obj_fumaca);
+    instance_destroy();
 }
 
 image_alpha = clamp(image_alpha + 0.01, 0, 1);

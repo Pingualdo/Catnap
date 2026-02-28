@@ -3,7 +3,7 @@
   "%Name":"spr_chegada",
   "bboxMode":2,
   "bbox_bottom":63,
-  "bbox_left":35,
+  "bbox_left":22,
   "bbox_right":38,
   "bbox_top":39,
   "collisionKind":1,

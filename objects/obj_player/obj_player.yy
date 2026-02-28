@@ -14,10 +14,7 @@
     "name":"player",
     "path":"folders/Objetos/player.yy",
   },
-  "parentObjectId":{
-    "name":"obj_bloco",
-    "path":"objects/obj_bloco/obj_bloco.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
