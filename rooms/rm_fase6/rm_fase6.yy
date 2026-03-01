@@ -48,6 +48,7 @@
     {"name":"inst_4E74B0BF","path":"rooms/rm_fase6/rm_fase6.yy",},
     {"name":"inst_49E70B30","path":"rooms/rm_fase6/rm_fase6.yy",},
     {"name":"inst_55AFDC13","path":"rooms/rm_fase6/rm_fase6.yy",},
+    {"name":"inst_2542000C","path":"rooms/rm_fase6/rm_fase6.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -85,6 +86,7 @@
         {"$GMRInstance":"v4","%Name":"inst_4E74B0BF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4E74B0BF","objectId":{"name":"obj_portao_sn","path":"objects/obj_portao_sn/obj_portao_sn.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_portao_sn","path":"objects/obj_portao_sn/obj_portao_sn.yy",},"propertyId":{"name":"frame","path":"objects/obj_portao_sn/obj_portao_sn.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":336.0,"y":272.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2542000C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2542000C","objectId":{"name":"obj_keko","path":"objects/obj_keko/obj_keko.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":16.0,"y":272.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_1","depth":2,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":18,"SerialiseWidth":32,"TileCompressedData":[
           -96,0,2,14,15,-30,0,2,25,26,-30,0,5,42,41,42,42,43,-15,0,4,40,41,41,42,-8,0,4,7,8,9,10,-16,0,16,27,5,

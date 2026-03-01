@@ -1,7 +1,7 @@
 // 1. Segue o alvo
 if (instance_exists(alvo)) {
     x = alvo.x;
-    y = alvo.y - 10;
+    y = alvo.y - 6;
 }
 
 // 2. Efeito de Maquina de Escrever

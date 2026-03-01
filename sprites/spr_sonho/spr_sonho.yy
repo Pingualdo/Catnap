@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_sonho",
   "bboxMode":0,
-  "bbox_bottom":286,
+  "bbox_bottom":287,
   "bbox_left":0,
   "bbox_right":511,
   "bbox_top":0,
